@@ -46,16 +46,16 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.About,
 		{
 			name: "GitHub",
-			url: "https://github.com/saicaca/fuwari", // Internal links should not include the base path, as it is automatically added
+			url: "https://github.com/afterglowsdev", // Internal links should not include the base path, as it is automatically added
 			external: true, // Show an external link icon and will open in a new tab
 		},
 	],
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "assets/images/demo-avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	avatar: "assets/images/aftglw-avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "Ziyang Chen",
-	bio: "忘掉天地 仿佛也想不起自己 仍未忘相约看漫天黄叶远飞",
+	bio: "雨歇深院，灯照寒阶",
 	links: [
 		{
 			name: "bilibili",

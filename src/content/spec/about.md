@@ -27,18 +27,14 @@
 
 ## 🛠️ 正在折腾的事
 
-- **服务器管理**：长期维护着一个游戏社区，处理服务端优化及插件开发。
-- **博客建设**：基于 Hexo 搭建，正在研究如何更高效地管理图片托管与静态资源。
-- **内容创作**：不定期更新视频作品，尝试用影像还原生活原本的质感。
+- **博客建设**：基于 astro + fuwari 搭建，尝试二次美化
+- **计划中的内容创作**：更新视频作品。
 
 ## 💬 写在最后
 
-“尘埃”是微小的，但也是真实存在的。
-
-我不常更新，但这里留下的每一笔都是在某个真实瞬间的投影。如果你恰好路过，并对我折腾的东西感兴趣，欢迎随时交流。
+这里可能是真实的我。
 
 ---
 
-- **GitHub**: [Your GitHub Link]
-- **Email**: [Your Email]
-- **Projects**: [Link to your works]
+- [**GitHub**: afterglowsdev](https://github.com/afterglowsdev)
+- [**Email**](mailto:afterglowsdev@outlook.com)
